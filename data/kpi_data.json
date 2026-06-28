@@ -1,0 +1,242 @@
+[
+  {
+    "month": "2024-01",
+    "revenue": 258465.64,
+    "profit": 89664.47,
+    "orders": 69,
+    "customers": 62,
+    "avg_satisfaction": 83.606,
+    "avg_delivery_days": 4.493,
+    "conversion_rate": 0.228
+  },
+  {
+    "month": "2024-02",
+    "revenue": 193733.72,
+    "profit": 70778.01,
+    "orders": 63,
+    "customers": 60,
+    "avg_satisfaction": 82.837,
+    "avg_delivery_days": 4.619,
+    "conversion_rate": 0.194
+  },
+  {
+    "month": "2024-03",
+    "revenue": 408466.2,
+    "profit": 138075.92,
+    "orders": 83,
+    "customers": 74,
+    "avg_satisfaction": 81.737,
+    "avg_delivery_days": 5.205,
+    "conversion_rate": 0.28
+  },
+  {
+    "month": "2024-04",
+    "revenue": 272113.74,
+    "profit": 94888.85,
+    "orders": 72,
+    "customers": 64,
+    "avg_satisfaction": 81.459,
+    "avg_delivery_days": 4.931,
+    "conversion_rate": 0.235
+  },
+  {
+    "month": "2024-05",
+    "revenue": 244694.56,
+    "profit": 73622.95,
+    "orders": 60,
+    "customers": 56,
+    "avg_satisfaction": 83.263,
+    "avg_delivery_days": 5.017,
+    "conversion_rate": 0.216
+  },
+  {
+    "month": "2024-06",
+    "revenue": 282257.75,
+    "profit": 94890.32,
+    "orders": 70,
+    "customers": 64,
+    "avg_satisfaction": 80.711,
+    "avg_delivery_days": 4.886,
+    "conversion_rate": 0.239
+  },
+  {
+    "month": "2024-07",
+    "revenue": 348430.85,
+    "profit": 115556.16,
+    "orders": 84,
+    "customers": 75,
+    "avg_satisfaction": 80.537,
+    "avg_delivery_days": 4.714,
+    "conversion_rate": 0.269
+  },
+  {
+    "month": "2024-08",
+    "revenue": 257417.62,
+    "profit": 88607.16,
+    "orders": 73,
+    "customers": 68,
+    "avg_satisfaction": 82.442,
+    "avg_delivery_days": 4.822,
+    "conversion_rate": 0.224
+  },
+  {
+    "month": "2024-09",
+    "revenue": 366810.92,
+    "profit": 127839.08,
+    "orders": 90,
+    "customers": 76,
+    "avg_satisfaction": 81.551,
+    "avg_delivery_days": 4.689,
+    "conversion_rate": 0.272
+  },
+  {
+    "month": "2024-10",
+    "revenue": 303202.26,
+    "profit": 108509.14,
+    "orders": 82,
+    "customers": 75,
+    "avg_satisfaction": 79.128,
+    "avg_delivery_days": 4.732,
+    "conversion_rate": 0.246
+  },
+  {
+    "month": "2024-11",
+    "revenue": 313519.66,
+    "profit": 106617.07,
+    "orders": 84,
+    "customers": 77,
+    "avg_satisfaction": 80.885,
+    "avg_delivery_days": 5.0,
+    "conversion_rate": 0.25
+  },
+  {
+    "month": "2024-12",
+    "revenue": 292089.77,
+    "profit": 102061.64,
+    "orders": 65,
+    "customers": 61,
+    "avg_satisfaction": 82.828,
+    "avg_delivery_days": 4.431,
+    "conversion_rate": 0.242
+  },
+  {
+    "month": "2025-01",
+    "revenue": 264648.53,
+    "profit": 86103.05,
+    "orders": 78,
+    "customers": 73,
+    "avg_satisfaction": 83.164,
+    "avg_delivery_days": 5.179,
+    "conversion_rate": 0.231
+  },
+  {
+    "month": "2025-02",
+    "revenue": 222250.39,
+    "profit": 76265.03,
+    "orders": 67,
+    "customers": 63,
+    "avg_satisfaction": 82.566,
+    "avg_delivery_days": 4.896,
+    "conversion_rate": 0.198
+  },
+  {
+    "month": "2025-03",
+    "revenue": 370080.09,
+    "profit": 123257.17,
+    "orders": 92,
+    "customers": 80,
+    "avg_satisfaction": 80.898,
+    "avg_delivery_days": 4.337,
+    "conversion_rate": 0.276
+  },
+  {
+    "month": "2025-04",
+    "revenue": 324496.3,
+    "profit": 108989.63,
+    "orders": 89,
+    "customers": 81,
+    "avg_satisfaction": 82.198,
+    "avg_delivery_days": 4.607,
+    "conversion_rate": 0.258
+  },
+  {
+    "month": "2025-05",
+    "revenue": 236248.46,
+    "profit": 84882.31,
+    "orders": 59,
+    "customers": 56,
+    "avg_satisfaction": 83.028,
+    "avg_delivery_days": 4.22,
+    "conversion_rate": 0.209
+  },
+  {
+    "month": "2025-06",
+    "revenue": 319483.08,
+    "profit": 108943.02,
+    "orders": 83,
+    "customers": 73,
+    "avg_satisfaction": 80.846,
+    "avg_delivery_days": 4.675,
+    "conversion_rate": 0.254
+  },
+  {
+    "month": "2025-07",
+    "revenue": 238893.19,
+    "profit": 83873.07,
+    "orders": 75,
+    "customers": 70,
+    "avg_satisfaction": 82.168,
+    "avg_delivery_days": 4.76,
+    "conversion_rate": 0.212
+  },
+  {
+    "month": "2025-08",
+    "revenue": 250742.31,
+    "profit": 83200.13,
+    "orders": 65,
+    "customers": 59,
+    "avg_satisfaction": 82.717,
+    "avg_delivery_days": 4.185,
+    "conversion_rate": 0.22
+  },
+  {
+    "month": "2025-09",
+    "revenue": 346280.77,
+    "profit": 121714.71,
+    "orders": 77,
+    "customers": 68,
+    "avg_satisfaction": 82.539,
+    "avg_delivery_days": 5.156,
+    "conversion_rate": 0.265
+  },
+  {
+    "month": "2025-10",
+    "revenue": 233559.85,
+    "profit": 83162.09,
+    "orders": 77,
+    "customers": 71,
+    "avg_satisfaction": 81.58,
+    "avg_delivery_days": 4.857,
+    "conversion_rate": 0.205
+  },
+  {
+    "month": "2025-11",
+    "revenue": 229209.08,
+    "profit": 81281.66,
+    "orders": 68,
+    "customers": 62,
+    "avg_satisfaction": 82.179,
+    "avg_delivery_days": 4.824,
+    "conversion_rate": 0.201
+  },
+  {
+    "month": "2025-12",
+    "revenue": 326887.13,
+    "profit": 112625.82,
+    "orders": 75,
+    "customers": 64,
+    "avg_satisfaction": 82.762,
+    "avg_delivery_days": 4.507,
+    "conversion_rate": 0.261
+  }
+]

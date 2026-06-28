@@ -1,0 +1,38 @@
+[
+  {
+    "customer_segment": "Mid-Market",
+    "revenue": 2244058.42,
+    "profit": 776710.01,
+    "customers": 298,
+    "orders": 632,
+    "satisfaction": 81.941,
+    "retention_rate": 0.91
+  },
+  {
+    "customer_segment": "Enterprise",
+    "revenue": 1955050.93,
+    "profit": 670516.09,
+    "customers": 223,
+    "orders": 340,
+    "satisfaction": 81.883,
+    "retention_rate": 0.86
+  },
+  {
+    "customer_segment": "Strategic",
+    "revenue": 1488390.73,
+    "profit": 500408.31,
+    "customers": 164,
+    "orders": 211,
+    "satisfaction": 81.291,
+    "retention_rate": 0.79
+  },
+  {
+    "customer_segment": "SMB",
+    "revenue": 1216481.79,
+    "profit": 417774.05,
+    "customers": 297,
+    "orders": 617,
+    "satisfaction": 82.09,
+    "retention_rate": 0.83
+  }
+]
