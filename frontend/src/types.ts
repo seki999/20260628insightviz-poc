@@ -1,3 +1,4 @@
+// CSV / JSON から読み込む注文単位のデータ構造。
 export interface SalesRecord {
   order_id: string;
   date: string;
@@ -14,12 +15,14 @@ export interface SalesRecord {
   delivery_days: number;
 }
 
+// UI のフィルター状態。All は全件表示を表す。
 export interface Filters {
   region: string;
   department: string;
   category: string;
 }
 
+// KPI カードに表示する集計済み指標。
 export interface KpiSummary {
   totalSales: number;
   totalProfit: number;

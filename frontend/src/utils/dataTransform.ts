@@ -1,6 +1,7 @@
 import { Filters, KpiSummary, SalesRecord } from "../types";
 
 export function filterSales(records: SalesRecord[], filters: Filters): SalesRecord[] {
+  // 各フィルターが All の場合は、その軸では絞り込まない。
   return records.filter((record) => {
     const regionMatch = filters.region === "All" || record.region === filters.region;
     const departmentMatch = filters.department === "All" || record.department === filters.department;
@@ -10,6 +11,7 @@ export function filterSales(records: SalesRecord[], filters: Filters): SalesReco
 }
 
 export function calculateKpis(records: SalesRecord[]): KpiSummary {
+  // ダッシュボード上部のカードに表示する主要 KPI をクライアント側で再計算する。
   const totalSales = sum(records, "sales");
   const totalProfit = sum(records, "profit");
   const orders = records.length;
@@ -26,6 +28,7 @@ export function calculateKpis(records: SalesRecord[]): KpiSummary {
 }
 
 export function aggregateByMonth(records: SalesRecord[]) {
+  // Vega-Lite の時系列チャートで扱いやすいよう、YYYY-MM-01 単位に集約する。
   const monthly = new Map<string, { month: string; sales: number; profit: number; orders: number }>();
 
   records.forEach((record) => {
@@ -41,6 +44,7 @@ export function aggregateByMonth(records: SalesRecord[]) {
 }
 
 export function aggregateByCategory(records: SalesRecord[]) {
+  // D3 のカテゴリ別棒グラフ向けに、売上・利益・注文件数をカテゴリ単位で集計する。
   const categories = new Map<string, { category: string; sales: number; profit: number; orders: number }>();
 
   records.forEach((record) => {
@@ -55,5 +59,6 @@ export function aggregateByCategory(records: SalesRecord[]) {
 }
 
 function sum(records: SalesRecord[], key: "sales" | "profit") {
+  // KPI 計算で繰り返し使う単純合計を小さな関数に分ける。
   return records.reduce((total, record) => total + record[key], 0);
 }

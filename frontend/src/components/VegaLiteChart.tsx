@@ -19,16 +19,19 @@ export function VegaLiteChart({ data }: { data: MonthlyPoint[] }) {
     }
 
     const updateWidth = () => {
+      // Vega-Lite の container 幅が 0 になる環境があるため、親要素の実測値を明示的に渡す。
       const width = panelRef.current?.getBoundingClientRect().width ?? 0;
       setChartWidth(Math.max(320, Math.floor(width - 36)));
     };
 
     updateWidth();
+    // 画面幅やレイアウト変更に追従してチャート幅を更新する。
     const observer = new ResizeObserver(updateWidth);
     observer.observe(panelRef.current);
     return () => observer.disconnect();
   }, []);
 
+  // Vega-Lite は「データ列をどの視覚表現に割り当てるか」を宣言的に定義できる。
   const spec: VisualizationSpec = {
     width: chartWidth,
     height: 320,

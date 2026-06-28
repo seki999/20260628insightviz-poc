@@ -7,10 +7,12 @@ interface FilterPanelProps {
 }
 
 function uniqueValues(records: SalesRecord[], key: keyof SalesRecord) {
+  // データから選択肢を作ることで、サンプルデータ変更時も UI を自動追従させる。
   return ["All", ...Array.from(new Set(records.map((record) => String(record[key])))).sort()];
 }
 
 export function FilterPanel({ records, filters, onChange }: FilterPanelProps) {
+  // 地域・部門・カテゴリの 3 軸を同じ select UI で扱う。
   const options = {
     region: uniqueValues(records, "region"),
     department: uniqueValues(records, "department"),

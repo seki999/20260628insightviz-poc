@@ -1,4 +1,5 @@
 :root {
+  /* 業務ダッシュボード向けに、白背景と濃い文字色を基調にする。 */
   color: #172033;
   background: #f6f8fb;
   font-family:
@@ -14,12 +15,14 @@ body {
 }
 
 .app-shell {
+  /* 横幅を制限し、ワイド画面でもコンテンツが広がりすぎないようにする。 */
   width: min(1440px, calc(100% - 40px));
   margin: 0 auto;
   padding: 28px 0 44px;
 }
 
 .page-header {
+  /* タイトルとフィルターを同じ行に配置し、最初の画面で操作軸が見えるようにする。 */
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   gap: 24px;
@@ -49,6 +52,7 @@ h2 {
 }
 
 .filter-panel {
+  /* 3つのフィルターを均等に並べ、条件変更の導線をまとめる。 */
   display: grid;
   grid-template-columns: repeat(3, minmax(150px, 1fr));
   gap: 12px;
@@ -76,6 +80,7 @@ select {
 }
 
 .kpi-grid {
+  /* KPI は横並びで比較できるよう、同じ幅のカードにする。 */
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 12px;
@@ -107,6 +112,7 @@ select {
 }
 
 .dashboard-grid {
+  /* 主要チャートを2カラムで配置し、一覧性と詳細確認を両立する。 */
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(420px, 0.9fr);
   gap: 16px;
@@ -130,6 +136,7 @@ select {
 }
 
 .d3-wrap {
+  /* D3 の SVG と HTML tooltip を同じ基準位置で重ねられるようにする。 */
   position: relative;
 }
 
@@ -154,6 +161,7 @@ select {
 }
 
 @media (max-width: 980px) {
+  /* タブレット・スマートフォンでは縦積みにして、横スクロールを避ける。 */
   .page-header,
   .dashboard-grid,
   .kpi-grid {

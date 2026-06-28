@@ -17,6 +17,8 @@ interface D3CustomChartProps {
 export function D3CustomChart({ data, selectedCategory, onSelectCategory }: D3CustomChartProps) {
   const ref = useRef<SVGSVGElement | null>(null);
   const tooltipRef = useRef<HTMLDivElement | null>(null);
+
+  // 売上が大きいカテゴリから並べることで、棒グラフの比較をしやすくする。
   const sortedData = useMemo(() => [...data].sort((a, b) => b.sales - a.sales), [data]);
 
   useEffect(() => {
@@ -26,9 +28,11 @@ export function D3CustomChart({ data, selectedCategory, onSelectCategory }: D3Cu
     const height = 360;
     const margin = { top: 20, right: 32, bottom: 52, left: 72 };
 
+    // React の再描画と D3 の直接 DOM 操作が衝突しないよう、描画前に SVG を初期化する。
     svg.selectAll("*").remove();
     svg.attr("viewBox", `0 0 ${width} ${height}`).attr("role", "img");
 
+    // D3 の scale を使い、データ値を SVG 座標と色に変換する。
     const x = d3
       .scaleBand()
       .domain(sortedData.map((item) => item.category))
@@ -41,6 +45,7 @@ export function D3CustomChart({ data, selectedCategory, onSelectCategory }: D3Cu
       .range([height - margin.bottom, margin.top]);
     const color = d3.scaleOrdinal<string>().domain(sortedData.map((item) => item.category)).range(d3.schemeTableau10);
 
+    // 軸は D3 の axis helper で生成し、業務ダッシュボードとして読みやすい目盛りにする。
     svg
       .append("g")
       .attr("transform", `translate(0,${height - margin.bottom})`)
@@ -49,6 +54,7 @@ export function D3CustomChart({ data, selectedCategory, onSelectCategory }: D3Cu
       .attr("font-size", 12);
     svg.append("g").attr("transform", `translate(${margin.left},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(d3.format("$.2s")));
 
+    // 棒グラフ本体。クリックされたカテゴリ以外は淡色にし、選択状態を視覚化する。
     svg
       .selectAll("rect")
       .data(sortedData, (item: unknown) => (item as CategorySummary).category)
@@ -62,6 +68,7 @@ export function D3CustomChart({ data, selectedCategory, onSelectCategory }: D3Cu
       .attr("tabIndex", 0)
       .style("cursor", "pointer")
       .on("pointermove", (event, item) => {
+        // SVG 内ではなく HTML tooltip を使い、hover 情報を読みやすく表示する。
         tooltip
           .style("opacity", "1")
           .style("left", `${event.offsetX + 16}px`)
@@ -69,6 +76,7 @@ export function D3CustomChart({ data, selectedCategory, onSelectCategory }: D3Cu
           .html(`<strong>${item.category}</strong><br/>Sales: ${d3.format("$,.0f")(item.sales)}<br/>Orders: ${item.orders}`);
       })
       .on("pointerleave", () => tooltip.style("opacity", "0"))
+      // 同じカテゴリを再クリックした場合は選択解除し、全体表示に戻す。
       .on("click", (_event, item) => onSelectCategory(selectedCategory === item.category ? null : item.category));
   }, [onSelectCategory, selectedCategory, sortedData]);
 

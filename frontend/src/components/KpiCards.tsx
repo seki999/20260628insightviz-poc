@@ -8,6 +8,7 @@ const currency = new Intl.NumberFormat("en-US", { style: "currency", currency: "
 const percent = new Intl.NumberFormat("en-US", { style: "percent", maximumFractionDigits: 1 });
 
 export function KpiCards({ summary }: KpiCardsProps) {
+  // 表示項目を配列化し、カード UI の追加・削除をしやすくする。
   const cards = [
     { label: "Total sales", value: currency.format(summary.totalSales) },
     { label: "Profit", value: currency.format(summary.totalProfit) },
